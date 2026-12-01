@@ -390,6 +390,7 @@ inertial motion capture
 inertial sensor
 infield shift
 information aggregation
+information extraction
 information fusion
 information need
 information network
