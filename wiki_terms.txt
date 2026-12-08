@@ -628,7 +628,9 @@ post-hoc
 posture correction
 power index
 power system
+practical test
 prediction error
+prediction interval
 prediction market
 predictive learning
 predictive modeling
