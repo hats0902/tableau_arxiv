@@ -512,6 +512,7 @@ motion planning
 motion tracker
 motion tracking
 motion video
+motion-capture
 motor behavior
 motor control
 motor skill
