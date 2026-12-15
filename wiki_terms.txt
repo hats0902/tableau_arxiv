@@ -682,6 +682,7 @@ recommender system
 recurrent neural network
 recurve bow
 red card
+referring expression
 regression analysis
 regression model
 reinforcement learning
