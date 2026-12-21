@@ -328,6 +328,7 @@ health care
 health coaching
 health service
 heart rate
+heat stress
 hedonic game
 hidden markov model
 hierarchical clustering
@@ -751,6 +752,7 @@ software patch
 space exploration
 space-time
 sparse autoencoder
+spatial intelligence
 spatial reasoning
 spatio-temporal reasoning
 spectral density
@@ -902,6 +904,7 @@ virtual-reality
 vision transformer
 vision-language model
 visual modeling
+visual perception
 visual reasoning
 visual storytelling
 visual tracking
