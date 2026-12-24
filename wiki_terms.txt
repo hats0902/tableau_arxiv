@@ -554,6 +554,7 @@ natural language
 natural language generation
 natural-language
 navigation system
+near-real-time
 negative result
 network analysis
 neural field
@@ -927,4 +928,5 @@ word word
 world cup
 world model
 x-cross
+youth sport
 z-score
